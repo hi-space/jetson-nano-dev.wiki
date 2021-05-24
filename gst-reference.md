@@ -1,1 +1,2 @@
 - https://m.blog.naver.com/PostView.naver?blogId=chandong83&logNo=221263551742&proxyReferer=https:%2F%2Fwww.google.com%2F
+- https://labs.isee.biz/index.php/Example_GStreamer_Pipelines
